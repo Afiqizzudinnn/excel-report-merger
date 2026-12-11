@@ -72,7 +72,7 @@ Then open http://localhost:8000. Internet is needed once to load the fonts and S
 
 ## About
 
-Built by **Ahmad Afiq Izzudin**, Business Process & Automation Analyst. I designed the process and the matching rules, and used AI assistance to write the code faster.
+Built by **Ahmad Afiq Izzudin**, Business Process & Automation Analyst. I designed the process and the matching rules.
 
 [LinkedIn](https://www.linkedin.com/in/afiq-izzudin-27aaa936b) · Part of my Office Toolkit, together with the [Excel Data Cleaner](https://github.com/Afiqizzudinnn/excel-data-cleaner) and the [Automation ROI Calculator](https://github.com/Afiqizzudinnn/automation-roi-calculator).
 
